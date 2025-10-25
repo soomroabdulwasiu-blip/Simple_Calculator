@@ -33,4 +33,5 @@ Result: 50
 **Name:** Abdul Wasiu
 <br>
 
-**About Me:** Software Engineering student passionate about C++ programming and building beginner-friendly projects for portfolio purposes.
+**About Me:** Software Engineering student at **Mehran University of Engineering and Technology SZAB Campus Khairpur** passionate about C++ programming and building beginner-friendly projects for portfolio purposes.
+GitHub is my journey to improve step by step 🚀
